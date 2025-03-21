@@ -62,7 +62,7 @@ class Healer : MonoBehaviour {
 
 Now let's fill our scripts with the correct scriptable object.
 
-![](/Docs/Assets/Float_Variable_Assignment.png)
+![](https://github.com/xNicklaj/SimpleSOAP/raw/main/Docs/Assets/Float_Variable_Assignment.png)
 
 You can see that once filled out the inspector will show you the current value of the variable, as well as allow you to change it directly while inspecting the script.
 
