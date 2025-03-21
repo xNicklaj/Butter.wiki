@@ -34,7 +34,7 @@ Moreover we will see in a later page how holding data in a scriptable will be us
 
 Let's head to our asset explorer and right click, then navigate to `Create > Simple SOAP > Variables > Float`
 
-![](/Docs/Assets/Float_Variable.png)
+![](https://github.com/xNicklaj/SimpleSOAP/blob/main/Docs/Assets/Float_Variable.png?raw=true)
 
 The scriptable you created will look something like this. The fields are self-explainatory, so we can move back to our scripts and use the newly created variable to sever the link between our classes.
 
