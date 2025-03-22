@@ -1,4 +1,4 @@
-Welcome to the SimpleSOAP wiki!
+Welcome to the Butter wiki!
 
 In these pages you will find some useful scenarios that will teach you how to use this framework.
 
