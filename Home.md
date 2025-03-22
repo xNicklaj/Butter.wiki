@@ -7,3 +7,4 @@ Before starting, if you don't know what the Scriptable Object Architectural Patt
 - [Scriptable Variables](https://github.com/xNicklaj/SimpleSOAP/wiki/1.-Scriptable-Variables)
 - [Scriptable Events](https://github.com/xNicklaj/SimpleSOAP/wiki/2.-Scriptable-Events)
 - [Data Persistency](https://github.com/xNicklaj/SimpleSOAP/wiki/3.-Data-Persistency)
+- [Runtime Sets](https://github.com/xNicklaj/SimpleSOAP/wiki/4.-Runtime-Sets)
