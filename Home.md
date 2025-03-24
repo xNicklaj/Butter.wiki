@@ -8,4 +8,4 @@ Before starting, if you don't know what the Scriptable Object Architectural Patt
 - [Events](https://github.com/xNicklaj/Butter/wiki/2.-Events)
 - [Data Persistency](https://github.com/xNicklaj/Butter/wiki/3.-Data-Persistency)
 - [Runtime Sets](https://github.com/xNicklaj/Butter/wiki/4.-Runtime-Sets)
-- [Object Pools](https://github.com/xNicklaj/Butter/wiki/5.-Object-Pool)
+- [Object Pools](https://github.com/xNicklaj/Butter/wiki/5.-Object-Pools)
